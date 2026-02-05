@@ -1,0 +1,28 @@
+body {
+    background: transparent;
+    font-family: Arial, sans-serif;
+}
+
+#garage {
+    width: 420px;
+    background: #111;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.vehicle {
+    padding: 10px;
+    background: #1a1a1a;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.actions { margin-top: 8px; display: flex; gap: 6px; }
+.actions button { background: #222; color: #fff; border: 1px solid #333; padding: 6px 8px; border-radius: 4px; cursor: pointer; }
+.actions button:hover { background: #333 }
+
+.stored { border-left: 4px solid green; }
+.out { border-left: 4px solid orange; }
+.impound { border-left: 4px solid red; }
